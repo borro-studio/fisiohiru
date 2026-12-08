@@ -15,6 +15,7 @@ PAGES = [
   {"id": "ekografia",
    "title": ("Ekografia muskulueskeletikoa", "Ecografía musculoesquelética"),
    "lead": ("Lesioa ikusi, neurtu eta jarraitu, tratamendua asmatzeko.", "Ver, medir y seguir la lesión para acertar con el tratamiento."),
+   "img": "ekografoa.jpg", "img_tall": True,
    "body": [
     ("Ekografiari esker lesio mota, kokapena eta tamaina ikus ditzakegu. Horrela, tratamendu zehatza ezarri eta errekuperazio azkarrerako teknika egokienak aukeratzen ditugu: EPI ekogidatua, neuromodulazioa edo puntzio lehorra, besteak beste.",
      "La ecografía nos permite ver el tipo de lesión, su ubicación y su tamaño. Así establecemos un tratamiento específico y elegimos las técnicas más adecuadas para una pronta recuperación: EPI ecoguiada, neuromodulación o punción seca, entre otras."),
@@ -93,6 +94,7 @@ PAGES = [
   {"id": "t-care",
    "title": ("T-Care tekarterapia", "T-Care tecarterapia"),
    "lead": ("Barneko beroa, ehunak birsortzeko.", "Calor interno para regenerar los tejidos."),
+   "img": "tcare.jpg", "img_tall": True,
    "body": [
     ("T-Care maiztasun handiko korronteen bidezko radiofrekuentzia sistema bat da. Ehunen barruan tenperatura igoera lokalizatu bat sortzen du, eta horrek zirkulazioa, oxigenazioa eta zelulen metabolismoa areagotzen ditu.",
      "T-Care es un sistema de radiofrecuencia mediante corrientes de alta frecuencia. Produce un aumento de temperatura interno y localizado que incrementa la circulación, la oxigenación y el metabolismo celular."),

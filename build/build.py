@@ -79,7 +79,8 @@ def service_block(s, i):
     out.append(f'<h2>{t(s["title"])}</h2>')
     out.append(f'<p class="sec-lead">{t(s["lead"])}</p>')
     if s.get("img"):
-        out.append(f'<figure class="sec-img"><img src="assets/{s["img"]}" alt="" loading="lazy"></figure>')
+        tall = " sec-img--tall" if s.get("img_tall") else ""
+        out.append(f'<figure class="sec-img{tall}"><img src="assets/{s["img"]}" alt="" loading="lazy"></figure>')
     out.append('<div class="sec-body">' + "".join(f"<p>{t(p)}</p>" for p in s["body"]) + "</div>")
     if s.get("list"):
         items = "".join(f'<li><i class="ph ph-check"></i>{t(x, "span")}</li>' for x in s["list"])
