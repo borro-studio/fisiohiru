@@ -128,6 +128,7 @@ PAGES = [
   {"id": "gantxoterapia",
    "title": ("Fibrolisi diakutanea (gantxoterapia)", "Fibrolisis diacutánea (ganchoterapia)"),
    "lead": ("Gihar planoen arteko atxikidurak askatzeko.", "Para liberar adherencias entre planos musculares."),
+   "img": "gantxoterapia.jpg",
    "body": [
     ("\"Gantxoterapia\" izenez ezaguna, altzairuzko kako txiki batzuekin egiten den teknika da. Gihar eta ehun ezberdinen arteko atxikidurak askatzen ditu eta haien arteko irristatze naturala berreskuratzen du.",
      "Conocida popularmente como \"ganchoterapia\", es una técnica que se realiza con unos pequeños ganchos de acero. Libera adherencias entre distintos músculos y tejidos y restablece su deslizamiento natural."),
@@ -147,6 +148,7 @@ PAGES = [
   {"id": "uroginekologikoa",
    "title": ("Fisioterapia uroginekologikoa", "Fisioterapia uroginecológica"),
    "lead": ("Oso ohikoak diren arazoak, isilean gordetzen direnak. Eta badute irtenbidea.", "Problemas muy comunes que se suelen ocultar. Y tienen solución."),
+   "img": "cabina2.jpg",
    "body": [
     ("Zoru pelbikoaren eta sexu-eremuaren disfuntzioak ebaluatu, tratatu eta prebenitzen ditugu: emakumeengan batez ere erditze ostean eta menopausian, eta gizonengan prostatako kirurgiaren ondoren.",
      "Evaluamos, tratamos y prevenimos las disfunciones del suelo pélvico y de la esfera sexual: en la mujer sobre todo en el postparto y la menopausia, y en el hombre tras una cirugía de próstata."),
@@ -204,7 +206,7 @@ PAGES = [
   {"id": "hipopresiboak",
    "title": ("Gimnasia abdominal hipopresiboa", "Gimnasia abdominal hipopresiva"),
    "lead": ("Zoru pelbikoa eta sabel sakona indartzeko, presiorik gabe.", "Para fortalecer suelo pélvico y abdomen profundo, sin presión."),
-   "img": "hipopresiboak.jpg",
+   "img": "hipopresiboak-2.jpg",
    "body": [
     ("Jarrera eta arnasketa ariketa multzo bat da, hipopresioan egiten dena: sabelak eta diafragmak zoru pelbikoaren gainean egiten duten presioa kentzen da. Erditze ostean lehen aukerako teknika bihurtu da.",
      "Es un conjunto de ejercicios posturales y respiratorios que se realizan en hipopresión: se anula la presión que ejercen el abdomen y el diafragma sobre el suelo pélvico. Se ha convertido en una técnica de primera elección en el postparto."),
@@ -268,7 +270,7 @@ PAGES = [
   {"id": "mezieres",
    "title": ("Mézières metodoa", "Método Mézières"),
    "lead": ("Jarreraren berreziketa globala, zure parte hartze aktiboarekin.", "Reeducación postural global, con tu participación activa."),
-   "img": "mezieres.jpg",
+   "img": "mezieres.jpg", "img_tall": True,
    "body": [
     ("Françoise Mézièresek 1947an sortutako metodoa da, bakarka egiteko pentsatua. Luzaketa aktibo globalen eta gorputz pertzepzioaren bidez gihar eta artikulazio kateak berrorekatzen ditu, jarrera hobetuz eta mina arinduz.",
      "Es un método creado por Françoise Mézières en 1947, pensado para realizarse de forma individual. Mediante estiramientos activos globales y percepción corporal reequilibra las cadenas musculares y articulares, mejorando la postura y aliviando el dolor."),
