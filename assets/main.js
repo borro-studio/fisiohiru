@@ -56,6 +56,16 @@
     document.getElementById('map').replaceChildren(f);
   });
 
+  // galería de instalaciones
+  const gal = document.getElementById('gallery');
+  if (gal) {
+    const big = [...gal.querySelectorAll(':scope > img')], th = [...gal.querySelectorAll('.gal-thumbs button')];
+    th.forEach((b, i) => b.addEventListener('click', () => {
+      big.forEach((im, k) => im.classList.toggle('on', k === i));
+      th.forEach((t, k) => t.classList.toggle('on', k === i));
+    }));
+  }
+
   // reveal
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
   document.querySelectorAll('.rv').forEach(el => io.observe(el));
