@@ -85,27 +85,23 @@ html[lang="eu"] [lang="es"], html[lang="es"] [lang="eu"]{display:none!important}
 .hero-badge span{font-size:14px;color:var(--ink-3)}
 
 /* intro */
-.intro{padding:40px 0 110px}
+.intro{padding:40px 0 96px}
 .intro .statement{color:var(--ink);font-family:var(--display);font-size:clamp(1.6rem,3.1vw,2.5rem);line-height:1.2;letter-spacing:-.02em;max-width:26ch;font-weight:400}
 .intro .statement b{font-weight:600}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:64px;border-top:1.5px solid var(--ink)}
-.fact{padding:26px 28px 0 0}
-.fact + .fact{padding-left:28px;border-left:1px solid var(--line)}
-.fact .n{font-family:var(--display);font-size:3.2rem;font-weight:600;letter-spacing:-.04em;line-height:1}
-.fact p{margin-top:10px;font-size:15.5px;max-width:24ch}
 
 /* servicios: índice interactivo */
-.services{padding:0 0 120px}
-.sec-head{margin-bottom:44px;max-width:640px}
-.sec-head p{margin-top:16px;font-size:1.1rem}
+.services{padding:0 0 140px}
+.sec-head{margin-bottom:56px;max-width:none;display:grid;gap:18px;padding-top:88px;border-top:1.5px solid var(--ink)}
+.sec-head p{font-size:1.1rem;max-width:52ch}
+.services .sec-head h2{font-size:clamp(3rem,8vw,6.5rem);line-height:.95;letter-spacing:-.04em}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chips li{list-style:none;font-size:14px;font-weight:500;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
 .svc{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}
 .svc-list{list-style:none;border-top:1.5px solid var(--ink)}
 .svc-item{border-bottom:1px solid var(--line)}
-.svc-head{width:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;padding:28px 0;background:none;border:0;color:var(--ink);text-align:left;cursor:pointer;font:inherit}
+.svc-head{width:100%;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;padding:34px 0;background:none;border:0;color:var(--ink);text-align:left;cursor:pointer;font:inherit}
 .svc-head .ico{width:48px;height:48px;border-radius:999px;display:grid;place-items:center;font-size:22px;border:1px solid var(--line);color:var(--ink);transition:background .4s var(--ease),border-color .4s,color .4s}
-.svc-head h3{font-size:clamp(1.5rem,2.6vw,2.15rem);letter-spacing:-.025em;transition:transform .5s var(--ease)}
+.svc-head h3{font-size:clamp(1.6rem,3vw,2.6rem);letter-spacing:-.025em;transition:transform .5s var(--ease)}
 .svc-head .count{font-size:14px;color:var(--ink-3);white-space:nowrap;display:flex;align-items:center;gap:10px}
 .svc-head .count i{font-size:18px;color:var(--ink);transition:transform .45s var(--ease)}
 .svc-item.active .ico{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
@@ -232,9 +228,6 @@ footer a:hover{color:var(--ink)}
   .wrap{padding:0 16px}
   body{font-size:16px}
   .nav .btn{display:none}
-  .facts{grid-template-columns:1fr}
-  .fact + .fact{padding-left:0;border-left:0;border-top:1px solid var(--line)}
-  .fact{padding:22px 0}
   .rail{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
   .class-card h3{font-size:1.1rem;overflow-wrap:anywhere}
   .classes .top .note{white-space:normal;border-radius:var(--radius-sm)}
@@ -249,6 +242,8 @@ footer a:hover{color:var(--ink)}
   .map{min-height:320px}
   .classes,.team{padding:80px 0}
   .intro,.services,.space,.contact{padding-bottom:80px}
+  .services .sec-head{padding-top:56px;margin-bottom:40px}
+  .intro{padding-bottom:64px}
 }
 
 /* ===== páginas de servicio ===== */
